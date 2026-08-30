@@ -1,0 +1,11 @@
+{
+  "name": "pin-anything",
+  "version": "0.1.0",
+  "title": "Pin Anything",
+  "author": "Jay228",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.10"
+  ],
+  "description": "Pin any entity or map position using the shortcut-bar button or Alt+P.\nЗакрепляйте любую сущность или точку на карте кнопкой быстрого доступа или сочетанием Alt+P."
+}

@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 29. 08. 2026
+  Features:
+    - Added a shortcut-bar button and Alt+P hotkey for the pin tool.
+    - Added the custom map-pin-plus icon for the shortcut and tool.
+    - Added entity pins with rich-text entity icons and translated names.
+    - Added coordinate pins with a planet icon, the signal-map-marker icon, and coordinates.
